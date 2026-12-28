@@ -3,7 +3,7 @@
 
 package:
   name: r-bootnet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5dc2eced14acb283f009c473a5e5e1e18132acbae8557a4c3f5a371ccdae9234
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
